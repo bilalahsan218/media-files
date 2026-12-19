@@ -16,7 +16,7 @@ Inter Display, Lora and DejaVu Sans Mono come from /usr/share/fonts.
 ```bash
 mkdir -p ~/work/reel01 && cd ~/work/reel01
 cp ~/media-files/engine/v2/*.py ~/media-files/engine/v2/*.sh . && chmod +x *.sh
-mkdir -p icons && cp ~/fonts/lucide-static/package/icons/*.svg icons/
+mkdir -p icons && cp ~/fonts/lucide-static-*/package/icons/*.svg icons/
 cp ~/media-files/engine/v2/templates/{build_timeline.py,sound_example.py,thumb_example.py} .
 ```
 
